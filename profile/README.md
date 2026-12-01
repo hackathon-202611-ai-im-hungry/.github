@@ -97,10 +97,10 @@ npm run dev
 행정 혁신 해커톤 · 하루 시연용 MVP  
 저장소 접근은 조직 멤버에게만 열려 있습니다.
 
-| | GitHub |
-| :--- | :--- |
-| <img src="https://github.com/ENERGYMACARON.png" width="36" height="36" alt="ENERGYMACARON"> | [ENERGYMACARON](https://github.com/ENERGYMACARON) (하현수) |
-| <img src="https://github.com/otter1614.png" width="36" height="36" alt="otter1614"> | [otter1614](https://github.com/otter1614) |
-| <img src="https://github.com/heojvvoo.png" width="36" height="36" alt="heojvvoo"> | [heojvvoo](https://github.com/heojvvoo) |
-| <img src="https://github.com/hyeon2314.png" width="36" height="36" alt="hyeon2314"> | [hyeon2314](https://github.com/hyeon2314) |
-| <img src="https://github.com/jungmin7844-hash.png" width="36" height="36" alt="jungmin7844-hash"> | [jungmin7844-hash](https://github.com/jungmin7844-hash) |
+| | GitHub | 역할 |
+| :--- | :--- | :--- |
+| <img src="https://github.com/ENERGYMACARON.png" width="36" height="36" alt="ENERGYMACARON"> | [ENERGYMACARON](https://github.com/ENERGYMACARON) | PM · Fullstack |
+| <img src="https://github.com/otter1614.png" width="36" height="36" alt="otter1614"> | [otter1614](https://github.com/otter1614) | Backend · Rule Engine · LLM |
+| <img src="https://github.com/heojvvoo.png" width="36" height="36" alt="heojvvoo"> | [heojvvoo](https://github.com/heojvvoo) | Frontend · 대시보드 · 프로필 |
+| <img src="https://github.com/hyeon2314.png" width="36" height="36" alt="hyeon2314"> | [hyeon2314](https://github.com/hyeon2314) | Frontend · 혜택 · 신청 준비 |
+| <img src="https://github.com/jungmin7844-hash.png" width="36" height="36" alt="jungmin7844-hash"> | [jungmin7844-hash](https://github.com/jungmin7844-hash) | Frontend · UI · AI 상담 |
