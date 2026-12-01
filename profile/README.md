@@ -99,8 +99,8 @@ npm run dev
 
 | | GitHub | 역할 |
 | :--- | :--- | :--- |
-| <img src="https://github.com/ENERGYMACARON.png" width="36" height="36" alt="ENERGYMACARON"> | [ENERGYMACARON](https://github.com/ENERGYMACARON) | Fullstack |
-| <img src="https://github.com/otter1614.png" width="36" height="36" alt="otter1614"> | [otter1614](https://github.com/otter1614) | PM · Backend · Rule Engine · LLM |
+| <img src="https://github.com/otter1614.png" width="36" height="36" alt="otter1614"> | [otter1614](https://github.com/otter1614) | PM · Backend |
+| <img src="https://github.com/ENERGYMACARON.png" width="36" height="36" alt="ENERGYMACARON"> | [ENERGYMACARON](https://github.com/ENERGYMACARON) | Fullstack · 서비스 연동 · QA |
 | <img src="https://github.com/heojvvoo.png" width="36" height="36" alt="heojvvoo"> | [heojvvoo](https://github.com/heojvvoo) | Frontend · 대시보드 · 프로필 |
 | <img src="https://github.com/hyeon2314.png" width="36" height="36" alt="hyeon2314"> | [hyeon2314](https://github.com/hyeon2314) | Frontend · 혜택 · 신청 준비 |
 | <img src="https://github.com/jungmin7844-hash.png" width="36" height="36" alt="jungmin7844-hash"> | [jungmin7844-hash](https://github.com/jungmin7844-hash) | Frontend · UI · AI 상담 |
